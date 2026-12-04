@@ -1,4 +1,4 @@
-name:  Jennifer Goulette
+name: Jennifer Goulette
 
 style:
   main_font: "'Verlag'"
@@ -9,203 +9,123 @@ style:
 
 links:
   - text: jennyg314@icloud.com
-    url:  www.linkedin.com/in/jennygpi
+    url: mailto:jennyg314@icloud.com
+  - text: LinkedIn
+    url: https://www.linkedin.com/in/jennygpi/
+  - text: Stillwater, MN
+    url:
+  - text: 651-571-6075
+    url:
 
 sections:
+  - name: Summary
+    emphasized: true
+    items:
+    - name:
+      points:
+      - Cybersecurity Analyst with hands-on experience in SOC operations, threat triage, incident response, and open-source intelligence (OSINT). Proven ability to lead technical investigations, conduct compliance-aligned audits, and deliver detailed reporting. CompTIA Security+ certified with training in digital forensics, GRC practices, and adversary tactics.
+
+  - name: Core Competencies & Technical Skills
+    emphasized: true
+    items:
+    - name:
+      notes:
+      - Security Monitoring & Incident Response
+      - Governance, Risk & Compliance (GRC)
+      - OSINT & Threat Intelligence
+      - SIEM Log Triage
+      - Python & Bash Scripting
+      - Audit Evidence Collection
+      - NIST CSF
+      - SOC 2 & HIPAA Readiness
+      - DNS/Network Traffic Analysis
+      - Risk Assessments
+      - Tabletop Exercises
+      - Security Policy Development
+      - Vulnerability & Threat Analysis
+      - Splunk
+      - Zeek
+      - Security Onion
+      - Volatility
+      - Wireshark
+      - Microsoft Teams
+      - Salesforce CRM
+      - CompTIA Security+
+      - Notary Public (MN)
+      - Reg. E and Reg. DD
+
+  - name: Cybersecurity Projects
+    emphasized: true
+    items:
+    - name: Cybersecurity Labs | University of Wisconsin
+      notes:
+      - October 2024 – July 2025
+      points:
+      - Memory Forensics & Malware Response — Used Volatility to analyze virtual memory dumps, extract suspicious processes, and identify malware indicators. Reconstructed attack vectors using PowerShell activity and execution artifacts.
+      - OSINT & DNS Tunneling Simulation — Simulated attacker behavior via DNS tunneling (Iodine); analyzed traffic patterns in Wireshark. Flagged suspicious domain behavior and reported on C2 signals.
+      - Threat Hunting Automation — Developed Bash/Python scripts to automate file scanning with ClamAV; integrated recursive detection and parsed infected hash logs to support rapid remediation.
+
   - name: Work
     emphasized: true
     items:
-
-    - name: Stillwater Motors
+    - name: Stillwater Motor Company
       notes:
-      Sales Consultant
-      - #
+      - Automotive Sales Consultant
+      - April 2023 – September 2023
       points:
-      - Researched and benchmarked cost-effective GPU mining options for the Grin cryptocurrency
-      - Designed and implemented a resilient security and custody system for Fund holdings
-      - Contributes to day-to-day fund operations and strategy
+      - Delivered customer onboarding covering connected vehicle data, privacy, and security features; translated technical system functionality into guidance for non-technical audiences.
+      - Leveraged VinSolutions CRM to analyze customer behavior trends and build secure communication workflows while maintaining sensitive client data.
+      - Completed GM compliance training and supported customers with OnStar security systems and secure onboarding.
 
     - name: Andersen Windows
       notes:
-      - Software Engineer
-      - Platform SDK
-      - October 2015 to May 2017
+      - Technical Support & Service Analyst
+      - August 2022 – March 2023
       points:
-      - Developed a custom codegen framework for the Platform SDK codebase, automating the manual creation of C++ deserialization, C++ to C FFI, C headers, C to C# FFI, C# API wrappers, C++ API wrappers, site documentation, and Doxygen documentation, totaling tens of thousands of lines of code and dramatically improving team productivity
+      - Diagnosed product-related service issues and managed ticket workflows in Salesforce CRM.
+      - Led secure communication with contractors and customers, resolving service and warranty issues.
+      - Coordinated with global partners via Microsoft Teams and provided consultation on product replacements and data-supported product selection.
+      - Minimized repeat service requests through technical troubleshooting, follow-up, and documentation accuracy.
 
-    - name: Wells Fargo
+    - name: Wells Fargo Bank
       notes:
-      - Software Engineer
-      - July 2015 to October 2015
+      - Personal Banker
+      - December 2021 – June 2022
       points:
-      - Contributed fifteen patches to Bitcoin Core
-      - Refactored Bitcoin Core regression test framework for length and readability
+      - Investigated phishing/vishing cases and educated customers on fraud indicators and MFA setup.
+      - Blocked a high-risk international wire transfer scam through proactive escalation and intervention.
+      - Maintained strict confidentiality of sensitive financial records and served as a licensed Notary Public focused on secure identity verification and fraud prevention.
 
-    - name:  Lowe’s
-      notes:
-      - Software Engineer and VJ
-      - November 2013 to July 2015
-      points:
-      - Designed and implemented two creative-coding frameworks, the first in JavaScript and targeting the browser, and the second in C++ using OpenGL, both for real-time audio-reactive visuals
-      - Performed live sets with both frameworks in clubs in Oakland and Tokyo
-
-    - name:  Deluxe
-      notes:
-      - Co-founder and Lead Developer
-      - February 2013 to November 2013
-      points:
-      - Designed and implemented a scalable cloud music sharing service on AWS
-
-    - name:  Herberger’s
-      notes:
-      - Site Reliability and Software Engineer
-      - July 2010 to February 2013
-      points:
-      - Designed and implemented a cross-browser JavaScript 3D rendering library
-      - Prototyped countless different UI concepts and experiments for Street View
-      - Served on the on-call rotation for Google’s front end reverse proxy and multiple layers of front end load balancing that handle all requests to all Google services
-
-  - name:       Education
+  - name: Education
     emphasized: true
     items:
-    - name: University of Wisconsin#
+    - name: Dunwoody College
       notes:
-      - B.A.
-      - Computer Science
-      - 3.5 GPA
-      - Fall 2009
-      grid:
-      - Computer Programs*
-      - Data Structures*
-      - Machine Structures*
-      - Discrete Mathematics
-      - Artificial Intelligence
-      - Digital Design
-      - Operating Systems
-      - Computer Networks
-      - Computer Graphics
-      - Database Systems
-      - Algorithms
-      - Languages & Compilers*
-      aside: "* A+ grade received"
+      - A.A.S. in Automotive Technology
+      - Minneapolis, MN
 
-  - name: Misc.
+    - name: University of Wisconsin — Madison
+      notes:
+      - Cybersecurity Certificate
+      - July 2025
+      - Courses: Threat Hunting, Digital Forensics, Incident Response, Infrastructure Security, Ethical Hacking
+
+  - name: Certifications
     emphasized: true
     items:
-
-    - name: Research Programmer
+    - name: CompTIA Security+
       notes:
-      - Par Lab, UC Berkeley
-      - Summer 2009
+      - October 2025
+    - name: TDX Arena IR Expert
+      notes:
+      - July 2025
+
+  - name: Professional Development
+    emphasized: true
+    items:
+    - name:
       points:
-      - Developed a case-study implementation of DSW graph traversal using the SKETCH software synthesis system
-      - Co-designed and implemented a new implementation of SKETCH in Scala
-
-    - name: "Teaching Assistant"
-      notes:
-      - "CS 61C: Machine Structures, UC Berkeley"
-      - Spring 2008
-      points:
-      - Demystified topics including pipelined CPU design, caches, virtual memory, I/O, parallelism, and assembly language programming in weekly discussion sections
-      - Co-designed and implemented a wholly new class project, which was acclaimed for fun-factor and pedagogy alike and reused in later classes
-      - Rated 4.7 out of 5.0 by students for overall teaching effectiveness
-
-    - name: Programming Intern
-      notes:
-      - Double Fine Productions
-      - Summer 2007
-      points:
-      - Overhauled the application layer of an in-development next-gen game for maintainability and clarity, moving and altering thousands of lines of code
-      - Collaborated as part of a small team of artists and programmers in the conception, design, and implementation of an experimental, in-house game
-      - Devised and built a thread utilization display system for the PS3 and Xbox 360
-      - Upgraded the game engine’s PS3 multitasking subsystem with functionality to reload SPU binaries on the fly
-
-    - name: Peer Instructor
-      notes:
-      - UC Berkeley Self-paced Center
-      - Spring 2007 to Fall 2007
-      points:
-      - Instructed individual students in 9 different self-paced computer science courses
-      - Communicated the joy and creativity of computer science to students with a wide range of majors, backgrounds, and interests
-
-  - name: Activities
-    items:
-    - name: Recurse Center
-      link: https://www.recurse.com/
-      notes:
-      - Spring 2018
-      - Winter 2014
-
-  - name: Projects
-    items:
-    - name: just
-      link: 
-      notes:
-      - CLI task runner written in Rust
-      - 7k stars
-      - 1.1 million downloads
-    - name: resume
-      link: https://github.com/casey/resume
-      notes:
-      - This resume
-
-  - name: Publications
-    items:
-    - name: Programming with Angelic Nondeterminism
-      link: https://rodarmor.com/static/popl2010.pdf
-      notes:
-      - 37th POPL Symposium, R. Bodik et al.
-
-  - name: Art
-    items:
-    - name: Partyline
-      link: https://youtu.be/VJXBb-Gubok
-      notes:
-      - Exhibited at The Creator’s Project San Francisco 2012 with Brandon Liu
-
-  - name: Comedy
-    items:
-    - name: boot
-      link: https://www.youtube.com/watch?v=TURoRXbWBWk
-      notes:
-      - An infinite loop
-    - name: recursive spreadsheets
-      link: https://www.youtube.com/watch?v=1WkMpa5zfTA
-      notes:
-      - Why not?
-
-  - name: Skills
-    entries:
-    - Verilog
-    - MIPS
-    - x86
-    - GLSL
-    - C
-    - C++
-    - Rust
-    - Java
-    - Haskell
-    - Python
-    - sh
-    - Scheme
-    - JavaScript
-    - Bitcoin
-    - BitTorrent
-    - HTML
-    - CSS
-    - Git
-    - Unix
-    - OpenGL
-    - English
-    - Hebrew
-    - Spanish
-
-  - name: Interests
-    entries:
-    - Decentralized systems
-    - competitive governance
-    - games
-    - music
-    - graphics
-    - languages
-    - art
+      - Preparing for Splunk certification with focus on alert logic, SIEM correlation, and triage.
+      - Studying NIST CSF, CIS Controls, and SOC 2 readiness.
+      - Expanding Python scripting for investigative automation, parsing, and log forensics.
+      - Monitoring MITRE ATT&CK updates and current CVEs to enhance threat analysis capabilities.
