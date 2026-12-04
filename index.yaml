@@ -1,4 +1,4 @@
-name:  Casey Rodarmor
+name:  Jennifer Goulette
 
 style:
   main_font: "'Verlag'"
@@ -8,24 +8,24 @@ style:
   - 'https://rodarmor.com/verlag/index.css'
 
 links:
-  - text: casey@rodarmor.com
-    url:  mailto:casey@rodarmor.com
+  - text: jennyg314@icloud.com
+    url:  www.linkedin.com/in/jennygpi
 
 sections:
   - name: Work
     emphasized: true
     items:
 
-    - name: Layer 1 Capital
+    - name: Stillwater Motors
       notes:
-      - Head of Opportunity Fund Operations
-      - November 2018 to Present
+      Sales Consultant
+      - #
       points:
       - Researched and benchmarked cost-effective GPU mining options for the Grin cryptocurrency
       - Designed and implemented a resilient security and custody system for Fund holdings
       - Contributes to day-to-day fund operations and strategy
 
-    - name: Oculus VR
+    - name: Andersen Windows
       notes:
       - Software Engineer
       - Platform SDK
@@ -33,7 +33,7 @@ sections:
       points:
       - Developed a custom codegen framework for the Platform SDK codebase, automating the manual creation of C++ deserialization, C++ to C FFI, C headers, C to C# FFI, C# API wrappers, C++ API wrappers, site documentation, and Doxygen documentation, totaling tens of thousands of lines of code and dramatically improving team productivity
 
-    - name: Chaincode Labs
+    - name: Wells Fargo
       notes:
       - Software Engineer
       - July 2015 to October 2015
@@ -41,7 +41,7 @@ sections:
       - Contributed fifteen patches to Bitcoin Core
       - Refactored Bitcoin Core regression test framework for length and readability
 
-    - name:  Self-employed
+    - name:  Lowe’s
       notes:
       - Software Engineer and VJ
       - November 2013 to July 2015
@@ -49,14 +49,14 @@ sections:
       - Designed and implemented two creative-coding frameworks, the first in JavaScript and targeting the browser, and the second in C++ using OpenGL, both for real-time audio-reactive visuals
       - Performed live sets with both frameworks in clubs in Oakland and Tokyo
 
-    - name:  Kaiju Inc.
+    - name:  Deluxe
       notes:
       - Co-founder and Lead Developer
       - February 2013 to November 2013
       points:
       - Designed and implemented a scalable cloud music sharing service on AWS
 
-    - name:  Google
+    - name:  Herberger’s
       notes:
       - Site Reliability and Software Engineer
       - July 2010 to February 2013
@@ -68,7 +68,7 @@ sections:
   - name:       Education
     emphasized: true
     items:
-    - name: University of California at Berkeley
+    - name: University of Wisconsin#
       notes:
       - B.A.
       - Computer Science
@@ -139,7 +139,7 @@ sections:
   - name: Projects
     items:
     - name: just
-      link: https://github.com/casey/just
+      link: 
       notes:
       - CLI task runner written in Rust
       - 7k stars
@@ -197,7 +197,7 @@ sections:
     - Unix
     - OpenGL
     - English
-    - Swedish
+    - Hebrew
     - Spanish
 
   - name: Interests
